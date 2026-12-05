@@ -1,0 +1,13 @@
+dataset,anomaly_mode,detector,missed_injected_anomalies
+breast_cancer_wisconsin,multiple,isolation_forest,57
+breast_cancer_wisconsin,multiple,knn,15
+breast_cancer_wisconsin,multiple,lof,8
+breast_cancer_wisconsin,single,isolation_forest,75
+breast_cancer_wisconsin,single,knn,54
+breast_cancer_wisconsin,single,lof,41
+wine_quality_red,multiple,isolation_forest,162
+wine_quality_red,multiple,knn,48
+wine_quality_red,multiple,lof,31
+wine_quality_red,single,isolation_forest,195
+wine_quality_red,single,knn,82
+wine_quality_red,single,lof,65

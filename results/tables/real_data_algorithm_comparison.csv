@@ -1,0 +1,7 @@
+dataset,algorithm_a,algorithm_b,mean,std
+breast_cancer_wisconsin,knn,isolation_forest,0.5454545454545454,0.0787295821622217
+breast_cancer_wisconsin,knn,lof,0.6069930069930071,0.2092440443041961
+breast_cancer_wisconsin,lof,isolation_forest,0.3230769230769231,0.10658774200423861
+wine_quality_red,knn,isolation_forest,0.4867172675521821,0.0692729576329101
+wine_quality_red,knn,lof,0.49371547992237647,0.14587103957252318
+wine_quality_red,lof,isolation_forest,0.33608531131750946,0.07434161766351619

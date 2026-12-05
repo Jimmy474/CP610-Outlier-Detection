@@ -1,0 +1,12 @@
+dataset,rows,feature_count,feature,dtype,missing_count,positive_infinity_count,negative_infinity_count,invalid_numeric_count,unique_values,constant,near_constant,duplicate_rows_in_feature_matrix
+wine_quality_red,1599,11,fixed acidity,float64,0,0,0,0,96,False,False,240
+wine_quality_red,1599,11,volatile acidity,float64,0,0,0,0,143,False,False,240
+wine_quality_red,1599,11,citric acid,float64,0,0,0,0,80,False,False,240
+wine_quality_red,1599,11,residual sugar,float64,0,0,0,0,91,False,False,240
+wine_quality_red,1599,11,chlorides,float64,0,0,0,0,153,False,False,240
+wine_quality_red,1599,11,free sulfur dioxide,float64,0,0,0,0,60,False,False,240
+wine_quality_red,1599,11,total sulfur dioxide,float64,0,0,0,0,144,False,False,240
+wine_quality_red,1599,11,density,float64,0,0,0,0,436,False,False,240
+wine_quality_red,1599,11,pH,float64,0,0,0,0,89,False,False,240
+wine_quality_red,1599,11,sulphates,float64,0,0,0,0,96,False,False,240
+wine_quality_red,1599,11,alcohol,float64,0,0,0,0,65,False,False,240
