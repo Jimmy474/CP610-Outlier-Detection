@@ -3,6 +3,13 @@
 Starter project for investigating how feature scaling and parameter settings affect
 KNN-distance, Local Outlier Factor (LOF), and Isolation Forest on two tabular datasets.
 
+## Group Members
+| Name         | Enrollment |
+|--------------|------------|
+| Jaimin Vashi | 261033420  |
+| Manav Modi   | 261033639  |
+| Jerry Nguyen | 261033802  |
+
 ## Research question
 
 How do feature scaling and parameter settings affect the detection performance and
